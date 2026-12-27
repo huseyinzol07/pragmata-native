@@ -54,8 +54,6 @@ The launcher uses **Snapdragon GSR2** by default. At 540p, Android scales the pi
 e2a45dd0a05061106929d6ab088b446cdc3a46a39572cda862a61ca1bd5246f2
 ```
 
-[Download the APK checksum](https://github.com/huseyinzol07/pragmata-native/releases/download/v0.1.4-native/SHA256SUMS.txt)
-
 ## 📲 Installation
 
 ### On a phone
