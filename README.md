@@ -54,6 +54,8 @@ The launcher uses **Snapdragon GSR2** by default. At 540p, Android scales the pi
 e2a45dd0a05061106929d6ab088b446cdc3a46a39572cda862a61ca1bd5246f2
 ```
 
+[Download the APK checksum](https://github.com/huseyinzol07/pragmata-native/releases/download/v0.1.4-native/SHA256SUMS.txt)
+
 ## 📲 Installation
 
 ### On a phone
@@ -94,11 +96,9 @@ The APK contains only the experimental launcher, native host and tools.
 
 ## 📜 License
 
-The combined Android build is **GPL-3.0-or-later**. Individual components retain their licenses. See `android/NOTICE.md` and `dm/gfx/vk_android/lsfg/COPYING` in the source archive.
+The combined Android build is **GPL-3.0-or-later**. Individual components retain their licenses. The APK includes notices, build settings and all changes under `assets/licenses/`.
 
-Download the [0.1.4-native Android source archive](https://github.com/huseyinzol07/pragmata-native/releases/download/v0.1.4-native/PRAGMATA-Native-0.1.4-native-source.tar.gz) and start with `BUILD-0.1.4-native.md`. GitHub's automatic source links contain the distribution repository. [SHA-256 checksums for the APK and Android source](https://github.com/huseyinzol07/pragmata-native/releases/download/v0.1.4-native/SHA256SUMS.txt) are available alongside the release.
-
-Upstream projects: [PRAGMATA Android Lab](https://github.com/KintsugiVK/pragmata-android-lab/tree/9cdb99244787d919b218b8ffdb1dc5939e2636f7) and [nxnative](https://github.com/seedds/nxnative).
+To reproduce the 0.1.4-native source, check out [PRAGMATA Android Lab at `9cdb992`](https://github.com/KintsugiVK/pragmata-android-lab/tree/9cdb99244787d919b218b8ffdb1dc5939e2636f7). From the root of that checkout, run `unzip -p /path/to/PRAGMATA-Native-0.1.4-native-arm64.apk assets/licenses/shaders.patch | git apply --binary --whitespace=nowarn -`. See `docs/REPRODUCIBILITY.md` for build instructions and `android/NOTICE.md` for credits, including [nxnative](https://github.com/seedds/nxnative).
 
 ## 📥 Download
 
